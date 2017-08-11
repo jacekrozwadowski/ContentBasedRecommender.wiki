@@ -25,3 +25,15 @@ I w końcu obliczenie podobieństw opisów poszczególnych artykułów
 I to wszystko. Reszta to pobranie danych i zapisanie ich w bazie Redis celem szybszego wykorzystania.
 
 
+Aby lepiej zrozumieć cykl postępowania przedstawię prosty przykład
+1. Posiadamy 4 dokumenty
+
+```
+corpus = [
+    (1, 'This is the first document.'),
+    (2, 'This is the second second document.'),
+    (3, 'And the third one.'),
+    (4, 'Is this the first document?'),
+]
+```
+
