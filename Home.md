@@ -51,4 +51,19 @@ ds = pd.DataFrame.from_records(corpus, columns=labels)
 vectorizer = TfidfVectorizer(analyzer='word', ngram_range=(1, 2), min_df=0, stop_words='english')
 ```
 
+4. Tworzymy macierz TFIDF która jest niczym innym jak oznaczeniem występowania poszczególnych słów i grup słów w poszczególnych dokumentach
+
+```
+tfidf_matrix = vectorizer.fit_transform(ds['description'].values.astype('U'))
+```
+
+Po tym kroku mam już słownik słów
+```
+>>> vectorizer.get_feature_names()
+[u'document', u'second', u'second document', u'second second']
+```
+
+
+
+
 
