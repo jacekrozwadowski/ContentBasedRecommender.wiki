@@ -14,7 +14,14 @@ czy chcemy korzystać z tego typu wektoryzera czy z TfidfVectorizer
 
 ```vectorizer = TfidfVectorizer(analyzer='word', ngram_range=(1, 3), min_df=0, stop_words='english')```
 
-Drugim krokiem jest storzenie macierzy "częstości" występowania poszczególnych słów
+Drugim krokiem jest stworzenie macierzy "częstości" występowania poszczególnych słów
 
 ```tfidf_matrix = vectorizer.fit_transform(ds['description'].values.astype('U'))```
+
+I w końcu obliczenie podobieństw opisów poszczególnych artykułów
+
+```cosine_similarities = linear_kernel(tfidf_matrix, tfidf_matrix)```
+
+I to wszystko. Reszta to pobranie danych i zapisanie ich w bazie Redis celem szybszego wykorzystania.
+
 
