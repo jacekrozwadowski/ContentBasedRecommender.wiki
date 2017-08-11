@@ -25,7 +25,8 @@ I w końcu obliczenie podobieństw opisów poszczególnych artykułów
 I to wszystko. Reszta to pobranie danych i zapisanie ich w bazie Redis celem szybszego wykorzystania.
 
 
-Aby lepiej zrozumieć cykl postępowania przedstawię prosty przykład
+
+### Aby lepiej zrozumieć cykl postępowania przedstawię prosty przykład
 1. Posiadamy 4 dokumenty
 
 ```
