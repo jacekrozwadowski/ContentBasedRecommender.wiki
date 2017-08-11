@@ -5,3 +5,17 @@ W projekcie [CollaborativeFilteringRecommender](https://github.com/jacekrozwadow
 Co jednak gdy takich danych nie posiadamy? Czy istnieje sposób na stworzenie systemu rekomendacji? Jest to tzw. “cold start problem” i można go rozwiązać w sposób następujący. Gdy użytkownik wchodzi na pierwszy artykuł system "podpowiada" mu artykuły "podobne", powiązane z tym artykułem. W jaki sposób uzyskać takie powiązane artykuły? Jedną z metod jest tagowanie czyli oznaczanie artykułów ręcznie. Ale istnieje prostsza metoda a mianowicie TFIDF (TF – term frequency, IDF – inverse document frequency). Posiadając dobre opisy posiadanych artykułów możemy zbudować bazę artykułów podobnych opierając się na analizie częstości występowania pojedynczych słów jak i grup słów. 
 
 A jak to wygląda od strony programistycznej? Posiadając środowisko python z biblioteką sci-kit możemy znów stosować gotowe rozwiązania. 
+
+W pierwszej kolejności tworzymy tzw. Wektoryzer. Do wyboru mamy kilka. Jednym z nich jest TfidfVectorizer czyli wektoryzer implementujący transformację TFIDF radzący sobie z problemem słów występujących często w danym języku. Drugi z nich HashingVectorizer dzięki sztuczce “hashing trick” lepiej radzi sobie z dużymi zbiorami danych. W prezentowanym przykładzie można wybrać dzięki opcji 
+
+```--use-hashing```
+
+czy chcemy korzystać z tego typu wektoryzera czy z TfidfVectorizer
+
+```vectorizer = TfidfVectorizer(analyzer='word', ngram_range=(1, 3), 
+                                     min_df=0, stop_words='english')```
+
+Drugim krokiem jest storzenie macierzy "częstości" występowania poszczególnych słów
+
+```tfidf_matrix = vectorizer.fit_transform(ds['description'].values.astype('U'))```
+
