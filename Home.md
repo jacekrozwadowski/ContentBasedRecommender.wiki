@@ -73,5 +73,15 @@ array([[ 1.        ,  0.        ,  0.        ,  0.        ],
        [ 1.        ,  0.        ,  0.        ,  0.        ]])
 ```
 
+Dokument 1 zawiera jedynie pierwsze słowo z listy dlatego posiada liczbę większą od 0 jedynie na pierwszej pozycji. Dokument 2 zawiera wszystkie 4 grupy dlatego posiada niezerowe wszystkie 4 pozycje. Dokument 3 nie zawiera żadnych wiec posiada zera na wszystkich 4 pozycjach. I w końcu dokument 4 posiada podobnie jak dokument 1 jedynie pierwsze słowo więc można przypuszczać, że dokumenty 1 i 4 będą identyczne.
+Aby uzyskać macierz podobieństw należy określić jak odległe od siebie są poszczególne wektory. Do tego celu używamy funkcji linear_kernel
+
+```
+cosine_similarities = linear_kernel(tfidf_matrix, tfidf_matrix)
+```
+
+która robi nic innego jak oblicza L2-norm w przestrzeni Euklidesowej czyli pierwiastek z sumy kwadratu różnic poszczególnych 
+
+![1/20](http://latex.codecogs.com/gif.latex?%5Cinline%20%5Csqrt%7B%5Csum_%7Bi%3D1%7D%5E%7Bn%7D%5Cleft%20%28%20xi-yi%20%5Cright%20%29%5E%7B2%7D%7D)
 
 
