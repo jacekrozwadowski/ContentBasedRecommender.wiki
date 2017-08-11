@@ -38,3 +38,17 @@ corpus = [
 ]
 ```
 
+2. Tworzymy z niego pandas DataFrame
+
+```
+labels = ['id', 'description']
+ds = pd.DataFrame.from_records(corpus, columns=labels)
+```
+
+3. Tworzymy wektoryzer TFIDF który pozwoli zanalizować nasze dokumenty
+
+```
+vectorizer = TfidfVectorizer(analyzer='word', ngram_range=(1, 2), min_df=0, stop_words='english')
+```
+
+
