@@ -63,7 +63,15 @@ Po tym kroku mam już słownik słów
 [u'document', u'second', u'second document', u'second second']
 ```
 
+Czyli będziemy operować na 4 zbiorach słów jak jest to pokazane powyżej. Macierz tfidf_matrix bedzie zawierała rozkład grup słów w poszczególnych dokumentach
 
+```
+>>> tfidf_matrix.toarray()
+array([[ 1.        ,  0.        ,  0.        ,  0.        ],
+       [ 0.25215917,  0.79011212,  0.39505606,  0.39505606],
+       [ 0.        ,  0.        ,  0.        ,  0.        ],
+       [ 1.        ,  0.        ,  0.        ,  0.        ]])
+```
 
 
 
