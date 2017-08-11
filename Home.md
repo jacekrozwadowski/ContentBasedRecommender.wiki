@@ -94,4 +94,8 @@ array([[ 1.        ,  0.25215917,  0.        ,  1.        ],
        [ 1.        ,  0.25215917,  0.        ,  1.        ]])
 ```
 
+Czyli dokument 1 i 4 są wg. naszej miary identyczne co wydaje się być jak najbardziej prawdziwe ponieważ pierwszy to 'This is the first document.' a czwarty 'Is this the first document?' Dokument 3 nie jest podobny do żadnego innego ponieważ nie posiada żadnego słowa które występuje również w innych dokumentach (pomijając angielskie "stop words"). Drugi dokument jest podobny w równym stopniu z dokumentem 1 jak i 4.
 
+Posiadając tak obliczone miary podobieństwa reszta zadania jest już jedynie pobraniem miar z poszczególnych kolumn lub wierszy (macierz jest symetryczna), usunięcie wartości z przekątnej (dokument zawsze jest podobny sam do siebie) i posegregowanie dokumentów wg miary podobieństwa. Voilà! Gotowe. 
+
+Pozostaje zapisać dane w bazie i mamy dostęp do artykułów podobnych w naszym oprogramowaniu np. sklepie internetowym
