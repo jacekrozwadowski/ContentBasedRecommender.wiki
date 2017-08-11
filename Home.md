@@ -84,4 +84,14 @@ która robi nic innego jak oblicza L2-norm w przestrzeni Euklidesowej czyli pier
 
 ![1/20](http://latex.codecogs.com/gif.latex?%5Cinline%20d%28%5Bx1%2C%20x2%2C%20.%20.%20.%20%2C%20xn%5D%2C%20%5By1%2C%20y2%2C%20.%20.%20.%20%2C%20yn%5D%29%20%3D%20%5Csqrt%7B%5Csum_%7Bi%3D1%7D%5E%7Bn%7D%5Cleft%20%28%20xi-yi%20%5Cright%20%29%5E%7B2%7D%7D)
 
+a tak wygląda to w naszym przypadku
+
+```
+>>> cosine_similarities
+array([[ 1.        ,  0.25215917,  0.        ,  1.        ],
+       [ 0.25215917,  1.        ,  0.        ,  0.25215917],
+       [ 0.        ,  0.        ,  0.        ,  0.        ],
+       [ 1.        ,  0.25215917,  0.        ,  1.        ]])
+```
+
 
