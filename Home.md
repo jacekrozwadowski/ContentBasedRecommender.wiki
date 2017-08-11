@@ -1,1 +1,3 @@
-Welcome to the ContentBasedRecommender wiki!
+# Content Based Recommender
+
+W projekcie 
