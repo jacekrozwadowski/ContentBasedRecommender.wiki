@@ -12,8 +12,7 @@ W pierwszej kolejności tworzymy tzw. Wektoryzer. Do wyboru mamy kilka. Jednym z
 
 czy chcemy korzystać z tego typu wektoryzera czy z TfidfVectorizer
 
-```vectorizer = TfidfVectorizer(analyzer='word', ngram_range=(1, 3), 
-                                     min_df=0, stop_words='english')```
+```vectorizer = TfidfVectorizer(analyzer='word', ngram_range=(1, 3), min_df=0, stop_words='english')```
 
 Drugim krokiem jest storzenie macierzy "częstości" występowania poszczególnych słów
 
